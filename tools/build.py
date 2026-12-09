@@ -191,7 +191,7 @@ def topbar(s, lang, home):
     return f"""<a class="skip" href="#main">{s['skip']}</a>
 <div class="wrap">
 <header class="top">
-<a class="logo" href="{s['path']}">Deniz Demir</a>
+<a class="logo" href="{s['path']}">M. Deniz Demir</a>
 <nav class="nav">
 <a class="sec" href="{p}#uygulamalar">{s['navApps']}</a>
 <a class="sec" href="{p}#hizmetler">{s['navServices']}</a>
