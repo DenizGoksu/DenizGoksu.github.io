@@ -18,7 +18,7 @@ STR = {
   kicker="Full-stack ve iOS geliştirici · İstanbul",
   h1="Güvenli backend'ler ve sade iPhone uygulamaları geliştiriyorum.",
   lead="Python ve FastAPI ile web platformları, Swift ile iPhone uygulamaları yapıyorum. Siber güvenlik eğitimi aldım; güvenlik her projemin baştan parçası.",
-  ctaContact="İletişime geç", cvBtn="Özgeçmiş (PDF)", cv="/cv/Murat_Deniz_Demir_CV_TR.pdf",
+  ctaContact="İletişime geç", cvBtn="Özgeçmiş (PDF)", cv="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOther="English CV (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOtherLang="en",
   appsNote="App Store'da, ücretsiz", download="App Store'dan indir",
   servicesTitle="Sizin için geliştirebilirim",
   servicesLead="İşletmeniz ya da fikriniz için uygulama, web sitesi veya yönetim paneli mi lazım? Fikirden yayına kadar tek elden yapıyorum.",
@@ -50,7 +50,7 @@ STR = {
   kicker="Full-stack and iOS developer · Istanbul",
   h1="I build secure backends and simple iPhone apps.",
   lead="I build web platforms with Python and FastAPI, and iPhone apps with Swift. I studied cybersecurity, so security is part of every project from day one.",
-  ctaContact="Get in touch", cvBtn="Résumé (PDF)", cv="/cv/Murat_Deniz_Demir_CV_EN.pdf",
+  ctaContact="Get in touch", cvBtn="Résumé (PDF)", cv="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOther="Türkçe özgeçmiş (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOtherLang="tr",
   appsNote="On the App Store, free", download="Download on the App Store",
   servicesTitle="I can build it for you",
   servicesLead="Need an app, a website or an admin panel for your business or idea? I take it from idea to launch, end to end.",
@@ -187,6 +187,7 @@ def page(lang):
 <a class="btn" href="{GITHUB}">GitHub</a>
 <a class="btn" href="{LINKEDIN}">LinkedIn</a>
 </div>
+<p class="note" style="margin:0"><a href="{s['cvOtherUrl']}" hreflang="{s['cvOtherLang']}" lang="{s['cvOtherLang']}">{s['cvOther']}</a></p>
 </section>
 
 <section class="block" id="uygulamalar">
@@ -218,7 +219,7 @@ def page(lang):
 <h2>{s['navAbout']}</h2>
 <p>{E(s['about1'])}</p>
 <p>{E(s['about2'])}</p>
-<a class="btn" href="{s['cv']}" style="align-self:flex-start">{DL_ICON}{s['cvBtn']}</a>
+<div class="row"><a class="btn" href="{s['cv']}">{DL_ICON}{s['cvBtn']}</a><a class="note" href="{s['cvOtherUrl']}" hreflang="{s['cvOtherLang']}" lang="{s['cvOtherLang']}">{s['cvOther']}</a></div>
 <div><h3 class="label">{s['tools']}</h3><div class="tags">{''.join(f'<span>{E(t)}</span>' for t in TOOLS)}</div></div>
 </div>
 <div class="col" style="gap:32px">
