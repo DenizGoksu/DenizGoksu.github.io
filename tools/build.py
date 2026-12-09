@@ -20,8 +20,8 @@ STR = {
   skip="İçeriğe geç", navApps="Uygulamalar", navServices="Hizmetler", navProjects="Projeler", navAbout="Hakkımda", navContact="İletişim",
   themeLabel="Koyu ya da açık tema", langLabel="Dil",
   kicker="FULL-STACK VE IOS GELİŞTİRİCİ · İSTANBUL",
-  h1="Güvenli backend'ler ve sade iPhone uygulamaları geliştiriyorum.",
-  lead="Python ve FastAPI ile web platformları, Swift ile iPhone uygulamaları yapıyorum. Siber güvenlik eğitimi aldım; güvenlik her projemin baştan parçası.",
+  h1="Merhaba, ben Deniz.\nWeb ve iPhone için yazılım geliştiriyorum.",
+  lead="Python ve FastAPI ile web platformları, Swift ile iPhone uygulamaları yapıyorum. Siber güvenlik eğitimim sayesinde güvenliği sonradan eklemiyorum, baştan kuruyorum.",
   ctaContact="İletişime geçin", cvBtn="Özgeçmiş (PDF)", cv="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOther="English CV (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOtherLang="en",
   appsNote="App Store'da, ücretsiz", download="App Store'dan indir",
   servicesTitle="Sizin için geliştirebilirim",
@@ -32,7 +32,7 @@ STR = {
             ("Web uygulaması ve API", "Rezervasyon sistemleri, yönetim panelleri ve FastAPI ile REST API'ler. Yayındaki bir rezervasyon platformunu tek başıma geliştirdim."),
             ("Güvenlik incelemesi", "Web uygulamanızın OWASP Top 10'a göre güvenlik kontrolü ve düzeltme önerileri.")],
   projectsTitle="GitHub projeleri", allProjects="Tüm projeler →",
-  about1="Merhaba, ben Deniz. Siber güvenlik eğitimi almış bir full-stack geliştiriciyim. Çekici, araç kiralama ve taksi hizmetleri sunan bir platformu tek geliştirici olarak sıfırdan geliştirip canlıda yönetiyorum.",
+  about1="Siber güvenlik eğitimi almış bir full-stack geliştiriciyim. Çekici, araç kiralama ve taksi hizmetleri sunan bir platformu tek geliştirici olarak sıfırdan geliştirip canlıda yönetiyorum.",
   about2="Boş zamanlarımda gerçek bir derdi çözen iPhone uygulamaları yapıyorum: Damper her gün gelen bahis SMS'lerinden bıkınca doğdu, Netmetre sınava hazırlananlar için.",
   tools="Kullandığım araçlar", expTitle="Deneyim", eduTitle="Eğitim", certTitle="Sertifikalar",
   exp=[("Full-Stack Developer", "Medjet Sağlık Hizmetleri", "Mayıs 2026 – Halen", "147 uç noktalı REST API, JWT ve rol bazlı yetkilendirme, iki adımlı doğrulama, WebSocket ile anlık bildirimler; platformun tek geliştiricisi."),
@@ -55,8 +55,8 @@ STR = {
   skip="Skip to content", navApps="Apps", navServices="Services", navProjects="Projects", navAbout="About", navContact="Contact",
   themeLabel="Dark or light theme", langLabel="Language",
   kicker="Full-stack and iOS developer · Istanbul",
-  h1="I build secure backends and simple iPhone apps.",
-  lead="I build web platforms with Python and FastAPI, and iPhone apps with Swift. I studied cybersecurity, so security is part of every project from day one.",
+  h1="Hi, I'm Deniz.\nI build software for the web and iPhone.",
+  lead="I build web platforms with Python and FastAPI, and iPhone apps with Swift. Thanks to my cybersecurity background, I don't bolt security on later; I build it in from the start.",
   ctaContact="Get in touch", cvBtn="Résumé (PDF)", cv="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOther="Türkçe özgeçmiş (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOtherLang="tr",
   appsNote="On the App Store, free", download="Download on the App Store",
   servicesTitle="I can build it for you",
@@ -67,7 +67,7 @@ STR = {
             ("Web apps and APIs", "Booking systems, admin panels and REST APIs built with FastAPI. I built a live booking platform on my own."),
             ("Security review", "A check of your web app against the OWASP Top 10, with fixes you can apply.")],
   projectsTitle="GitHub projects", allProjects="All projects →",
-  about1="Hi, I'm Deniz, a full-stack developer with a background in cybersecurity. I am the sole developer of a live booking platform for tow-truck, car rental and taxi services, built from scratch.",
+  about1="I'm a full-stack developer with a background in cybersecurity. I am the sole developer of a live booking platform for tow-truck, car rental and taxi services, built from scratch.",
   about2="In my spare time I build iPhone apps that solve real problems: Damper started when I got tired of daily betting spam, and Netmetre is for students preparing for exams.",
   tools="Tools I use", expTitle="Experience", eduTitle="Education", certTitle="Certifications",
   exp=[("Full-Stack Developer", "Medjet Sağlık Hizmetleri", "May 2026 – Present", "Sole developer of the platform: a 147-endpoint REST API, JWT and role-based access, two-factor login, real-time WebSocket notifications."),
@@ -212,7 +212,7 @@ def page(lang):
     out = [head(s, s["path"], s["title"], s["desc"]), topbar(s, lang, True), '<main id="main">']
     out.append(f"""<section class="hero">
 <p class="kicker">{E(s['kicker'])}</p>
-<h1>{E(s['h1'])}</h1>
+<h1>{E(s['h1']).replace(chr(10), '<br>')}</h1>
 <p class="lead">{E(s['lead'])}</p>
 <div class="btns">
 <a class="btn primary" href="#iletisim">{s['ctaContact']}</a>
