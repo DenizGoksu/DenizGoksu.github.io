@@ -7,6 +7,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://mdenizdemir.com"
 EMAIL = "muratdenizdemir.dev@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/murat-deniz-demir-693181252"
+FORM_URL = "https://form.mdenizdemir.com"
+# Cloudflare Turnstile site anahtarı (herkese açık; gizli anahtar Worker'da).
+TURNSTILE_SITEKEY = ""
+TURNSTILE_JS = '\n<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
 GITHUB = "https://github.com/DenizGoksu"
 
 STR = {
@@ -39,7 +43,10 @@ STR = {
        ("Web Geliştirme", "Handan Hayrettin Yelkikanat M.T.A.L.", "2018 – 2022")],
   certs=["Siber Olay Müdahale · BTK Akademi", "Sızma Testi · BTK Akademi", "Web Uygulama Güvenliği ve Sızma Testi · BTK Akademi",
          "Python ile Siber Güvenlik Uygulamaları · BTK Akademi", "Cyber Security Fundamentals · CyberExam"],
-  contactTitle="Birlikte çalışalım", contactText="İş teklifleri, freelance projeler ya da uygulamalarımla ilgili her şey için e-posta atabilirsin.",
+  contactTitle="Birlikte çalışalım", contactText="İş teklifleri, freelance projeler ya da uygulamalarımla ilgili her şey için bana yaz.",
+  direct="Doğrudan ulaş", copy="Kopyala", copied="Kopyalandı ✓", fName="Adın", fEmail="E-postan", fMsg="Mesajın", fMsgPh="Ne yapmak istiyorsun? Birkaç cümle yeterli.",
+  fSend="Gönder", fSending="Gönderiliyor…", fOk="Mesajın ulaştı, teşekkürler! En kısa sürede dönerim.", fErr="Mesaj gönderilemedi. Biraz sonra tekrar dene ya da doğrudan e-posta at.",
+  fCaptcha="Güvenlik doğrulaması tamamlanmadı. Kutunun yüklenmesini bekleyip tekrar dene.", fFields="Adını, geçerli bir e-posta adresini ve en az 10 karakterlik bir mesaj yaz.",
   notFound="Sayfa bulunamadı", notFoundText="Aradığın sayfa taşınmış ya da hiç olmamış olabilir.", home="Ana sayfaya dön",
  ),
  "en": dict(
@@ -71,7 +78,10 @@ STR = {
        ("High School Diploma, Web Development", "Vocational and Technical High School", "2018 – 2022")],
   certs=["Cyber Incident Response · BTK Akademi", "Penetration Testing · BTK Akademi", "Web Application Security and Penetration Testing · BTK Akademi",
          "Cybersecurity Applications with Python · BTK Akademi", "Cyber Security Fundamentals · CyberExam"],
-  contactTitle="Let's work together", contactText="For job offers, freelance projects or anything about my apps, send me an email.",
+  contactTitle="Let's work together", contactText="For job offers, freelance projects or anything about my apps, get in touch.",
+  direct="Reach me directly", copy="Copy", copied="Copied ✓", fName="Your name", fEmail="Your email", fMsg="Your message", fMsgPh="What would you like to build? A few sentences is enough.",
+  fSend="Send", fSending="Sending…", fOk="Your message arrived, thank you! I will get back to you soon.", fErr="The message could not be sent. Try again in a moment or email me directly.",
+  fCaptcha="The security check did not finish. Wait for the box to load and try again.", fFields="Please enter your name, a valid email address and a message of at least 10 characters.",
   notFound="Page not found", notFoundText="The page you are looking for may have moved or never existed.", home="Back to the home page",
  ),
 }
@@ -107,6 +117,24 @@ APPS = [
           ["Per-subject score charts", "Timed practice and study streaks", "iCloud backup, no ads, open source"])),
 ]
 
+
+
+def form_html(s, lang):
+    """İletişim formu; Turnstile anahtarı girilene kadar gösterilmez (o zamana kadar sadece doğrudan iletişim)."""
+    if not TURNSTILE_SITEKEY:
+        return ""
+    return f"""<form class="form" id="form" action="{FORM_URL}" method="post" novalidate data-ok="{E(s['fOk'])}" data-err="{E(s['fErr'])}" data-captcha="{E(s['fCaptcha'])}" data-fields="{E(s['fFields'])}" data-sending="{E(s['fSending'])}">
+<input type="hidden" name="lang" value="{lang}">
+<div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="f2">
+<label>{s['fName']}<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>{s['fEmail']}<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+</div>
+<label>{s['fMsg']}<textarea name="message" rows="5" required minlength="10" maxlength="5000" placeholder="{E(s['fMsgPh'])}"></textarea></label>
+<div class="cf-turnstile" data-sitekey="{TURNSTILE_SITEKEY}" data-theme="dark" data-language="{lang}" data-size="flexible"></div>
+<button type="submit" class="send">{s['fSend']}</button>
+<p class="status" role="status" aria-live="polite"></p>
+</form>"""
 
 def app_card(a, lang, download):
     desc, items = a[lang]
@@ -146,7 +174,7 @@ def head(s, path, title, desc, noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css">{TURNSTILE_JS if TURNSTILE_SITEKEY else ""}
 </head>
 <body>
 """
@@ -203,7 +231,7 @@ def page(lang):
     for n, (t, d) in enumerate(s["services"], 1):
         out.append(f'<div class="card"><span class="n">0{n}</span><span class="t">{E(t)}</span><span class="d">{E(d)}</span></div>')
     out.append(f"""</div>
-<div class="row"><a class="btn primary" href="mailto:{EMAIL}">{E(s['servicesCta'])}</a><span class="note">{E(s['servicesNote'])}</span></div>
+<div class="row"><a class="btn primary" href="#iletisim">{E(s['servicesCta'])}</a><span class="note">{E(s['servicesNote'])}</span></div>
 </section>
 
 <section class="block" id="projeler">
@@ -234,8 +262,13 @@ def page(lang):
 </section>
 
 <section class="cta" id="iletisim">
-<div class="txt"><h2>{E(s['contactTitle'])}</h2><p>{E(s['contactText'])}</p></div>
-<div class="acts"><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a><div class="two"><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}">GitHub</a></div></div>
+<div class="txt"><h2>{E(s['contactTitle'])}</h2><p>{E(s['contactText'])}</p>
+<div class="direct"><span class="dl">{s['direct']}</span>
+<div class="mailrow"><span class="addr">{EMAIL}</span><button type="button" class="copy" data-copy="{EMAIL}" data-done="{E(s['copied'])}">{s['copy']}</button></div>
+<div class="two"><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}">GitHub</a></div>
+</div>
+</div>
+{form_html(s, lang)}
 </section>
 </main>
 <footer><span>© 2026 Murat Deniz Demir</span><span>mdenizdemir.com</span></footer>
