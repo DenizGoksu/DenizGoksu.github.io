@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -96,7 +97,18 @@
 <div class="two"><a href="https://www.linkedin.com/in/murat-deniz-demir-693181252">LinkedIn</a><a href="https://github.com/DenizGoksu">GitHub</a></div>
 </div>
 </div>
-
+<form class="form" id="form" action="https://form.mdenizdemir.com" method="post" novalidate data-ok="Mesajın ulaştı, teşekkürler! En kısa sürede dönerim." data-err="Mesaj gönderilemedi. Biraz sonra tekrar dene ya da doğrudan e-posta at." data-captcha="Güvenlik doğrulaması tamamlanmadı. Kutunun yüklenmesini bekleyip tekrar dene." data-fields="Adını, geçerli bir e-posta adresini ve en az 10 karakterlik bir mesaj yaz." data-sending="Gönderiliyor…">
+<input type="hidden" name="lang" value="tr">
+<div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="f2">
+<label>Adın<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>E-postan<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+</div>
+<label>Mesajın<textarea name="message" rows="5" required minlength="10" maxlength="5000" placeholder="Ne yapmak istiyorsun? Birkaç cümle yeterli."></textarea></label>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAGnrKNwCe3pPqX3e" data-theme="dark" data-language="tr" data-size="flexible"></div>
+<button type="submit" class="send">Gönder</button>
+<p class="status" role="status" aria-live="polite"></p>
+</form>
 </section>
 </main>
 <footer><span>© 2026 Murat Deniz Demir</span><span>mdenizdemir.com</span></footer>

@@ -9,7 +9,7 @@ EMAIL = "muratdenizdemir.dev@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/murat-deniz-demir-693181252"
 FORM_URL = "https://form.mdenizdemir.com"
 # Cloudflare Turnstile site anahtarı (herkese açık; gizli anahtar Worker'da).
-TURNSTILE_SITEKEY = ""
+TURNSTILE_SITEKEY = "0x4AAAAAAGnrKNwCe3pPqX3e"
 TURNSTILE_JS = '\n<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
 GITHUB = "https://github.com/DenizGoksu"
 
