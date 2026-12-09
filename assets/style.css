@@ -54,21 +54,15 @@ h2 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-
 .g-3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .g-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 
-.app { border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 20px; }
+.app { border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 20px; background: var(--a-bg); color: var(--a-fg); border: 1px solid var(--a-border); }
 .app h3 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600; }
-.app p { margin: 0; font-size: 17px; line-height: 1.5; }
-.app ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+.app p { margin: 0; font-size: 17px; line-height: 1.5; color: var(--a-text); }
+.app ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: var(--a-list); }
 .app .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: auto; padding-top: 12px; }
-.app .get { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 12px; text-decoration: none; font-weight: 600; }
-.app .sub { font-size: 15px; font-weight: 500; }
-.damper { background: #0B1424; color: #F2F4F8; border: 1px solid var(--damperLine); }
-.damper p { color: #B8C0D0; } .damper ul { color: #DCE1EA; }
-.damper .get { background: #FFB020; color: #0B1424; } .damper .get:hover { color: #0B1424; opacity: .9; }
-.damper .sub { color: #FFB020; } .damper .sub:hover { color: #FFD27A; }
-.netmetre { background: var(--card); border: 1px solid var(--cardLine); }
-.netmetre p { color: var(--muted); }
-.netmetre .get { background: #C9295F; color: #FFFFFF; } .netmetre .get:hover { color: #FFFFFF; opacity: .9; }
-.netmetre .sub { color: var(--netLink); }
+.app .get { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 12px; text-decoration: none; font-weight: 600; background: var(--a-btn); color: var(--a-btnFg); }
+.app .get:hover { color: var(--a-btnFg); opacity: .9; }
+.app .sub { font-size: 15px; font-weight: 500; color: var(--a-link); }
+.app .sub:hover { color: var(--a-link); opacity: .8; }
 
 .card { background: var(--card); border: 1px solid var(--cardLine); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; }
 a.card:hover { border-color: var(--accent); color: inherit; }
