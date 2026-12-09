@@ -10,9 +10,8 @@ LINKEDIN = "https://www.linkedin.com/in/murat-deniz-demir-693181252"
 GITHUB = "https://github.com/DenizGoksu"
 DAMPER_STORE = "https://apps.apple.com/tr/app/id6841896082"
 NET_STORE = "https://apps.apple.com/tr/app/id6843988809"
-# Alt alan adları bağlanınca damper.mdenizdemir.com / netmetre.mdenizdemir.com olacak.
-DAMPER_SITE = ("https://denizgoksu.github.io/damper/", "Destek ve gizlilik", "Support and privacy")
-NET_SITE = ("https://denizgoksu.github.io/netmetre/", "Destek ve gizlilik", "Support and privacy")
+DAMPER_SITE = ("https://damper.mdenizdemir.com/", "damper.mdenizdemir.com", "damper.mdenizdemir.com")
+NET_SITE = ("https://netmetre.mdenizdemir.com/", "netmetre.mdenizdemir.com", "netmetre.mdenizdemir.com")
 
 STR = {
  "tr": dict(
