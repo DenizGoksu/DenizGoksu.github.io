@@ -19,17 +19,17 @@ STR = {
   desc="Python ve FastAPI ile güvenli web platformları, Swift ile sade iPhone uygulamaları. Damper ve Netmetre'nin geliştiricisi.",
   skip="İçeriğe geç", navApps="Uygulamalar", navServices="Hizmetler", navProjects="Projeler", navAbout="Hakkımda", navContact="İletişim",
   themeLabel="Koyu ya da açık tema", langLabel="Dil",
-  kicker="Full-stack ve iOS geliştirici · İstanbul",
+  kicker="FULL-STACK VE IOS GELİŞTİRİCİ · İSTANBUL",
   h1="Güvenli backend'ler ve sade iPhone uygulamaları geliştiriyorum.",
   lead="Python ve FastAPI ile web platformları, Swift ile iPhone uygulamaları yapıyorum. Siber güvenlik eğitimi aldım; güvenlik her projemin baştan parçası.",
-  ctaContact="İletişime geç", cvBtn="Özgeçmiş (PDF)", cv="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOther="English CV (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOtherLang="en",
+  ctaContact="İletişime geçin", cvBtn="Özgeçmiş (PDF)", cv="/cv/Murat_Deniz_Demir_CV_TR.pdf", cvOther="English CV (PDF)", cvOtherUrl="/cv/Murat_Deniz_Demir_CV_EN.pdf", cvOtherLang="en",
   appsNote="App Store'da, ücretsiz", download="App Store'dan indir",
   servicesTitle="Sizin için geliştirebilirim",
   servicesLead="İşletmeniz ya da fikriniz için uygulama, web sitesi veya yönetim paneli mi lazım? Fikirden yayına kadar tek elden yapıyorum.",
-  servicesCta="Projeni anlat", servicesNote="Ne yapmak istediğini birkaç cümleyle yazman yeterli.",
+  servicesCta="Projenizi anlatın",
   services=[("iPhone uygulaması", "Fikirden App Store'a: tasarım, geliştirme, TestFlight ve yayın süreci."),
             ("Web sitesi", "İşletmeniz ya da kendiniz için hızlı, mobil uyumlu tanıtım siteleri."),
-            ("Web uygulaması ve API", "Rezervasyon sistemleri, yönetim panelleri ve FastAPI ile REST API'ler."),
+            ("Web uygulaması ve API", "Rezervasyon sistemleri, yönetim panelleri ve FastAPI ile REST API'ler. Yayındaki bir rezervasyon platformunu tek başıma geliştirdim."),
             ("Güvenlik incelemesi", "Web uygulamanızın OWASP Top 10'a göre güvenlik kontrolü ve düzeltme önerileri.")],
   projectsTitle="GitHub projeleri", allProjects="Tüm projeler →",
   about1="Merhaba, ben Deniz. Siber güvenlik eğitimi almış bir full-stack geliştiriciyim. Çekici, araç kiralama ve taksi hizmetleri sunan bir platformu tek geliştirici olarak sıfırdan geliştirip canlıda yönetiyorum.",
@@ -43,11 +43,11 @@ STR = {
        ("Web Geliştirme", "Handan Hayrettin Yelkikanat M.T.A.L.", "2018 – 2022")],
   certs=["Siber Olay Müdahale · BTK Akademi", "Sızma Testi · BTK Akademi", "Web Uygulama Güvenliği ve Sızma Testi · BTK Akademi",
          "Python ile Siber Güvenlik Uygulamaları · BTK Akademi", "Cyber Security Fundamentals · CyberExam"],
-  contactTitle="Birlikte çalışalım", contactText="İş teklifi, freelance proje ya da uygulamalarım ve yazılımlarımla ilgili her şey: bir hata mı buldun, bir özellik mi istiyorsun, yoksa geliştirmeye katkı vermek mi istiyorsun? Yaz, hepsini okuyorum.",
-  direct="Doğrudan ulaş", copy="Kopyala", copied="Kopyalandı ✓", fName="Adın", fEmail="E-postan", fMsg="Mesajın", fMsgPh="İş teklifi, proje fikri, bir hata ya da öneri… Birkaç cümle yeterli.",
-  fSend="Gönder", fSending="Gönderiliyor…", fOk="Mesajın ulaştı, teşekkürler! En kısa sürede dönerim.", fErr="Mesaj gönderilemedi. Biraz sonra tekrar dene ya da doğrudan e-posta at.",
-  fCaptcha="Güvenlik doğrulaması tamamlanmadı. Kutunun yüklenmesini bekleyip tekrar dene.", fFields="Adını, geçerli bir e-posta adresini ve en az 10 karakterlik bir mesaj yaz.",
-  notFound="Sayfa bulunamadı", notFoundText="Aradığın sayfa taşınmış ya da hiç olmamış olabilir.", home="Ana sayfaya dön",
+  contactTitle="Birlikte çalışalım", contactText="İş teklifi, freelance proje ya da uygulamalarım ve yazılımlarımla ilgili her şey: bir hata mı buldunuz, bir özellik mi istiyorsunuz, yoksa geliştirmeye katkı vermek mi istiyorsunuz? Yazın, hepsini okuyorum.",
+  direct="Doğrudan ulaş", copy="Kopyala", copied="Kopyalandı ✓", fName="Adınız", fEmail="E-postanız", fMsg="Mesajınız", fMsgPh="İş teklifi, proje fikri, bir hata ya da öneri… Birkaç cümle yeterli.",
+  fSend="Gönder", fSending="Gönderiliyor…", fOk="Mesajınız ulaştı, teşekkürler! En kısa sürede dönüş yapacağım.", fErr="Mesaj gönderilemedi. Biraz sonra tekrar deneyin ya da doğrudan e-posta gönderin.",
+  fCaptcha="Güvenlik doğrulaması tamamlanmadı. Kutunun yüklenmesini bekleyip tekrar deneyin.", fFields="Lütfen adınızı, geçerli bir e-posta adresinizi ve en az 10 karakterlik bir mesaj yazın.",
+  notFound="Sayfa bulunamadı", notFoundText="Aradığınız sayfa taşınmış ya da hiç olmamış olabilir.", home="Ana sayfaya dön",
  ),
  "en": dict(
   html_lang="en", path="/en/", other="/", title="Murat Deniz Demir · Full-stack and iOS developer",
@@ -61,10 +61,10 @@ STR = {
   appsNote="On the App Store, free", download="Download on the App Store",
   servicesTitle="I can build it for you",
   servicesLead="Need an app, a website or an admin panel for your business or idea? I take it from idea to launch, end to end.",
-  servicesCta="Tell me about your project", servicesNote="A few sentences about what you need is enough.",
+  servicesCta="Tell me about your project",
   services=[("iPhone apps", "From idea to the App Store: design, development, TestFlight and release."),
             ("Websites", "Fast, mobile-friendly sites for your business or for yourself."),
-            ("Web apps and APIs", "Booking systems, admin panels and REST APIs built with FastAPI."),
+            ("Web apps and APIs", "Booking systems, admin panels and REST APIs built with FastAPI. I built a live booking platform on my own."),
             ("Security review", "A check of your web app against the OWASP Top 10, with fixes you can apply.")],
   projectsTitle="GitHub projects", allProjects="All projects →",
   about1="Hi, I'm Deniz, a full-stack developer with a background in cybersecurity. I am the sole developer of a live booking platform for tow-truck, car rental and taxi services, built from scratch.",
@@ -105,7 +105,7 @@ NET_ICON = '<svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-labe
 APPS = [
  dict(name="Damper", icon=DAMPER_ICON, store="https://apps.apple.com/tr/app/id6841896082", site="damper.mdenizdemir.com",
       colors=dict(bg="#0B1424", fg="#F2F4F8", text="#B8C0D0", list="#DCE1EA", border="var(--damperLine)", btn="#FFB020", btnFg="#0B1424", link="#FFB020"),
-      tr=("Bahis ve dolandırıcılık SMS'lerini sessizce İstenmeyen'e taşır. Kargo ve banka mesajların yerinde kalır.",
+      tr=("Bahis ve dolandırıcılık SMS'lerini sessizce İstenmeyen'e taşır. Kargo ve banka mesajları yerinde kalır.",
           ["Telefonda çalışan akıllı filtre", "Saldırı modu: SMS bombardımanına karşı", "Reklamsız, veri toplamaz, açık kaynak"]),
       en=("Quietly moves betting and scam texts to Junk. Your delivery and bank messages stay where they are.",
           ["On-device smart filter", "Attack mode against SMS floods", "No ads, no data collection, open source"])),
@@ -167,6 +167,11 @@ def head(s, path, title, desc, noindex=False):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{SITE}{path}">
+<meta property="og:image" content="{SITE}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{E(title)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1012" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -186,7 +191,7 @@ def topbar(s, lang, home):
     return f"""<a class="skip" href="#main">{s['skip']}</a>
 <div class="wrap">
 <header class="top">
-<a class="logo" href="{s['path']}">deniz demir</a>
+<a class="logo" href="{s['path']}">Deniz Demir</a>
 <nav class="nav">
 <a class="sec" href="{p}#uygulamalar">{s['navApps']}</a>
 <a class="sec" href="{p}#hizmetler">{s['navServices']}</a>
@@ -212,10 +217,8 @@ def page(lang):
 <div class="btns">
 <a class="btn primary" href="#iletisim">{s['ctaContact']}</a>
 <a class="btn" href="{s['cv']}">{DL_ICON}{s['cvBtn']}</a>
-<a class="btn" href="{GITHUB}">GitHub</a>
-<a class="btn" href="{LINKEDIN}">LinkedIn</a>
+<a class="note" href="{s['cvOtherUrl']}" hreflang="{s['cvOtherLang']}" lang="{s['cvOtherLang']}" style="align-self:center;margin-left:4px">{s['cvOther']}</a>
 </div>
-<p class="note" style="margin:0"><a href="{s['cvOtherUrl']}" hreflang="{s['cvOtherLang']}" lang="{s['cvOtherLang']}">{s['cvOther']}</a></p>
 </section>
 
 <section class="block" id="uygulamalar">
@@ -231,7 +234,7 @@ def page(lang):
     for n, (t, d) in enumerate(s["services"], 1):
         out.append(f'<div class="card"><span class="n">0{n}</span><span class="t">{E(t)}</span><span class="d">{E(d)}</span></div>')
     out.append(f"""</div>
-<div class="row"><a class="btn primary" href="#iletisim">{E(s['servicesCta'])}</a><span class="note">{E(s['servicesNote'])}</span></div>
+<div class="row"><a class="btn primary" href="#iletisim">{E(s['servicesCta'])}</a></div>
 </section>
 
 <section class="block" id="projeler">
