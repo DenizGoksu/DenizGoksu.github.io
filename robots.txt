@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mdenizdemir.com/sitemap.xml
